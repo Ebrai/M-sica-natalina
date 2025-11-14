@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+
+<body style="margin:0; padding:0; background:#000;">
+
+<audio id="bgMusic" autoplay controls loop>
+  <source src="https://server1.mtabrasil.com.br/play?id=l3iEnBThkIc" type="audio/mpeg">
+</audio>
+
+<script>
+  document.addEventListener("click", () => {
+    document.getElementById("bgMusic").play();
+  });
+</script>
+
+</body>
+</html>
